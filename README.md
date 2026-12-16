@@ -30,13 +30,13 @@ Dataset link: https://www.kaggle.com/datasets/harshmadhavan/vendor-performance-a
 vendor-performance-analysis/
 │
 ├── README.md
-├── .gitignore
 ├── Vendor Performance Report.pdf
 │
-├── ingestion_db.py
+├── scripts/
+|   
 │   └── Ingests CSV files into the database
 │
-├── get_vendor_summary.py
+├── notebooks/
 │   └── Generates a vendor summary table for analysis
 │
 ├── exploratory_data_analysis.ipynb

@@ -37,9 +37,7 @@ Effective inventory and sales management are critical in the retail sector. This
 ---
 <h2><a class="anchor" id="dataset"></a>Dataset</h2>
 
-- Multiple CSV files located in '/data/' folder (sales, vendors, inventory)
-- CSV files - sales.csv(14680064 rows), purchases(16777216 rows), purchase_prices(110355 rows), vendor_invoice(50271 rows)
-- Summary table created from ingested data and used for analysis
+Dataset link: https://www.kaggle.com/datasets/harshmadhavan/vendor-performance-analysis?select=begin_inventory.csv
 
 ---
 <h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>

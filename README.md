@@ -4,28 +4,12 @@ _Analyzing vendor efficiency and profitability to support strategic purchasing a
 
 ---
 
-## Table of Contents
-- <a href="#overview">Overview</a>
-- <a href="#business-problem">Business Problem</a>
-- <a href="#dataset">Dataset</a>
-- <a href="#tools--technologies">Tools & Technologies</a>
-- <a href="#project-structure">Project Structure</a>
-- <a href="#data-cleaning-preparation">Data Cleaning & Preparation</a>
-- <a href="#exploratory-data-analysis">Exploratory Data Analysis (EDA)</a>
-- <a href="#research-questions--key-findings">Research Questions & Key Findings</a>
-- <a href="#Power-BI-dashboard">Dashboard</a>
-- <a href="#how-to-run-this-project">How to Run This Project</a>
-- <a href="#final-recommendations">Final Recommendations</a>
-- <a href="#author--contact">Author & Contact</a>
-
----
-
-<h2><a class="anchor" id="overview"></a>Overview</h2>
+## OVERVIEW
 
 This project evaluates vendor performance and retail inventory dynamics to drive strategic insights for purchasing, pricing and inventory optimization. A complete data pipeline was built using SQL for ETL, Python for analysis and hypothesis testing.
 
 ---
-<h2><a class="anchor" id="business-problem"></a>Business Problem</h2>
+## BUSINESS PROBLEM
 
 Effective inventory and sales management are critical in the retail sector. This project aims to:
 - Identify underperforming brands needing pricing or promotional adjustments
@@ -35,19 +19,12 @@ Effective inventory and sales management are critical in the retail sector. This
 - Statistically validate differences in vendor profitability
 
 ---
-<h2><a class="anchor" id="dataset"></a>Dataset</h2>
+## DATASET
 
 Dataset link: https://www.kaggle.com/datasets/harshmadhavan/vendor-performance-analysis?select=begin_inventory.csv
 
 ---
-<h2><a class="anchor" id="tools--technologies"></a>Tools & Technologies</h2>
-
-- SQL (Common Table Expressions (CTEs), Joins, Filtering)
-- Python (Pandas, Matplotlib, Seaborn, Scipy)
-- Github
-
----
-<h2><a class="anchor" id="project-structure"></a>Project Structure</h2>
+## PROJECT STRUCTURE
 
 ```
 vendor-performance-analysis/
@@ -70,7 +47,7 @@ vendor-performance-analysis/
 ```
 
 ---
-<h2><a class="anchor" id="data-cleaning-preparation"></a>Data Cleaning & Preparation</h2>
+## DATA CLEANING & PREPARATION
 
 - Removed transactions with:
   - Gross Profit <= 0
@@ -80,7 +57,7 @@ vendor-performance-analysis/
 - Converted data types, handles outliers, merged lookup tables
 
 ---
-<h2><a class="anchor" id="exploratory-data-analysis"></a>Exploratory Data Analysis (EDA)</h2>
+## EXPLORATORY DATA ANALYSIS
 
 **Negative or Zero Values Detected:**
 - Gross Profit: Min -52,00.78 (loss making sales)
@@ -97,7 +74,7 @@ vendor-performance-analysis/
 - Negative between Profit Margin & Sales Price
 
 ---
-<h2><a class="anchor" id="research-questions--key-findings"></a>Research Questions & Key Findings</h2>
+## KEY FINDINGS
 
 1. **Brands for Promotions:** 198 brands with low sales but high profit margins
 2. **Top Vendors:** Top 10 Vendors contribute approximately 65% of purchases. **This possess risk of over-reliance**
@@ -109,33 +86,13 @@ vendor-performance-analysis/
 6. **Hypotheseis Testing:** Statistically significant difference in profit margins. **This highlights the need to diversify vendor strategies.**
 
 ---
-<h2><a class="anchor" id="Power-BI-dashboard"></a>Dashboard</h2>
+## DASHBOARD
 
 dashboard link: https://github.com/SanaaWeee2006/vendor-performance-analysis-sql-python/blob/main/vendor_performance_analysis_dashboard.pbix <br>
 image - https://github.com/SanaaWeee2006/vendor-performance-analysis-sql-python/blob/main/dashboard.png
 
 ---
-<h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
-
-1. Clone the repository:
-```bash
-git clone https://github.com/SanaaWeee2006/vendor-performance-analysis-sql-python.git
-```
-2. Load the CSVs and ingest into database:
-```bash
-python ingestion_db.py
-```
-3. Create vendor summary table:
-```bash
-python get_vendor_summary.py
-```
-5. Open and run notebooks:
-   - 'exploratory_data_analysis.ipynb'
-   - 'vendor_performance_analysis.ipynb'
-
-
----
-<h2><a class="anchor" id="final-recommendations"></a>Final Recommendations</h2>
+## RECOMMENDATIONS
 
 - Diversify vendor base to reduce risk
 - Optimize bulk order strategies

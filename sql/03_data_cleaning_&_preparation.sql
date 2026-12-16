@@ -11,7 +11,6 @@
 =================================================================================
 */
 
-
 WITH freight_summary AS (
 	SELECT 
 		vendor_number,
@@ -19,7 +18,6 @@ WITH freight_summary AS (
 	FROM raw.vendor_invoice
 	GROUP BY vendor_number
 ),
-
 purchase_summary AS (
 	SELECT 
 		p.vendor_number,
@@ -37,7 +35,6 @@ purchase_summary AS (
 	WHERE p.purchase_price > 0
 	GROUP BY p.vendor_number, p.vendor_name, p.brand, p.prd_description, p.purchase_price, pp.volume, pp.price
 ),
-
 sales_summary AS (
 	SELECT 
 		vendor_no,
@@ -49,7 +46,6 @@ sales_summary AS (
 	FROM raw.sales
 	GROUP BY vendor_no, brand
 )
-
 SELECT 
 	ps.vendor_number,
 	ps.vendor_name,
@@ -65,9 +61,7 @@ SELECT
 	COALESCE(ss.total_sales_price, 0) AS sales_price,
 	COALESCE(ss.total_excise_tax, 0) AS excise_tax,
 	fs.freight_cost
-
 INTO #temp
-
 FROM purchase_summary ps
 LEFT JOIN sales_summary ss
 	ON ps.vendor_number = ss.vendor_no AND ps.brand = ss.brand
@@ -82,7 +76,6 @@ WITH gross AS (
 		sales_dollars - total_purchase_dollars AS gross_profit
 	FROM #temp
 ),
-
 new_cols AS (
 	SELECT 
 		*,
@@ -112,8 +105,3 @@ INSERT INTO cleaned.summary (vendor_number,
 SELECT * 
 FROM new_cols
 WHERE gross_profit > 0 AND profit_margin > 0 AND sales_quantity > 0;
-
-
-
-
---SELECT * FROM #temp WHERE sales_quantity = 0

@@ -29,23 +29,27 @@ Dataset link: https://www.kaggle.com/datasets/harshmadhavan/vendor-performance-a
 ## PROJECT STRUCTURE
 
 ```
-vendor-performance-analysis/
+Vendor-Performance-Analysis/
 │
-├── README.md
-├── Vendor Performance Report.pdf
+├── data/
+│   └── dataset/
 │
 ├── scripts/
-|   
-│   └── Ingests CSV files into the database
+│   ├── 01_database_Creation.sql
+│   ├── 02_raw_load.sql
+│   └── 03_data_Cleaning_&_preparation.sql
 │
-├── notebooks/
-│   └── Generates a vendor summary table for analysis
-│
-├── exploratory_data_analysis.ipynb
-│   └── Exploratory data analysis and visualizations
-│
-└── vendor_performance_analysis.ipynb
-    └── Vendor performance analysis
+└── notebooks/
+|    └── Figures/
+|       ├── 1_distribution_plot.png
+|       ├── 2_boxplots.png
+        ├── 3_top_10_vendors.png
+        ├── 4_heatmap.png
+        ├── 5_brands_for_promotional_pricing_adjustments.png
+        ├── 6_top_vendors_&_brands.png
+        ├── 7_top_10_vendors_contribution.png
+        ├── 8_bulk_purchasing_&_unit_price.png
+        └── 9_confidence_interval.png
 ```
 
 ---

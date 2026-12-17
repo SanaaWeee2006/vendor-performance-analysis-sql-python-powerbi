@@ -151,17 +151,18 @@ Total Unsold Inventory Capital: $2.71M
 
 ![Profit Margin's](Figures/9_confidence_interval.png)
 
+- Low-performing vendors maintain higher margins but struggle with sales volumes. Company should investigate for potential pricing inefficiencies and market reach and promotional activities. Imporove marketing efforts and enhance distribution networks.
+- High-performing vendors have lower profit margins. The team should test by adjusting pricing, reducing operational costs. 
+
 ---
 ## RECOMMENDATIONS
 
-- Diversify vendor base to reduce risk
-- Optimize bulk order strategies
-- Reprice slow-moving, high-margin brands
-- clear unsold inventory strategically
+- Re-evaluate pricing for low-sales, high-margin brands to boost sales volume without sacrificing profitability. 
+- Diversify vendor partnerships to reduce dependency on a few suppliers and mitigate supply chain risks.
+- Leverage bulk purchasing advantages to maintain competitive pricing while maintaining satisfactory profit margins. 
+- Enhance marketing & distribution strategirs for low-performing vendors to drive higher sales volumes without compromising profit margins.
 
 ---
-<h2><a class="anchor" id="author--contact"></a>Author & Contact</h2>
-
 Author: Sana Perween
 
 Email: [per.sana.21@gmail.com] <br>

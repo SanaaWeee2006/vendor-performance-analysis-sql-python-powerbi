@@ -109,8 +109,25 @@ from targeted marketing, promotions, or price optimizations to increase volume
 without compromising profitability. 
 [Brands with lower sales but higher profit margin](Outputs/3_brands_for_adjustments.csv)
 
+4. **Impact of Bulk Purchasing on cost savings:**
 
-3. **Bulk Purchasing Impact:** Vendors buying in bulk get the lowest Unit purchase price, hence reducing cost per unit.
+| Order Size | Unit Purchase Price |
+| --- | --- |
+| Small | $39.06 |
+| Medium | $15.48 |
+| Large | $ 10.78 |
+
+[Unit Price Per Order Size](Outputs/6_unit_price_per_order_size.csv)
+
+![Impact of bulk purchasing on unit price](Figures/8_bulk_purchasing_&_unit_price.png)
+
+- Vendors buying in large quantities recieve 72% lower unit cost ($10.78). The price difference between small and large order is substantial. Bulk pricing strategies can encourage vendors to purchase in large volumes. This can increase total sales.
+- Bulk pricing strategies should also focus on maintaining profitabilty over discounts offered on bulk purchase. Lower unit cost without maintaining profits would lead to losses.
+
+5. **Vendors with Low Inventory Turnover:**
+
+
+   
 4. **Inventory Turnover:** $2.71M worth of unsold inventory
 5. **Vendor Profitability:**
        - High Profit Vendors: Mean Margin = 31.17%

@@ -100,13 +100,16 @@ The top 10 vendors contribute approximately 65% of total purchases. This over
 reliance on a few vendors may introduce risks such as supply chain disruptions, 
 indicating a need for diversification. 
 
-[Vendors](Outputs/1_vendors.csv) [Vendors Purchase Contribution](Outputs/5_top_vendors_contribution.csv)
+[Vendors](Outputs/1_vendors.csv)  [Vendors Purchase Contribution](Outputs/5_top_vendors_contribution.csv)
 
 3. **Brands Performance:**
 
+198 brands exhibit lower sales but higher profit margins, which could benefit 
+from targeted marketing, promotions, or price optimizations to increase volume 
+without compromising profitability. 
+[Brands with lower sales but higher profit margin](Outputs/3_brands_for_adjustments.csv)
 
-1. **Brands for Promotions:** 198 brands with low sales but high profit margins
-2. **Top Vendors:** Top 10 Vendors contribute approximately 65% of purchases. **This possess risk of over-reliance**
+
 3. **Bulk Purchasing Impact:** Vendors buying in bulk get the lowest Unit purchase price, hence reducing cost per unit.
 4. **Inventory Turnover:** $2.71M worth of unsold inventory
 5. **Vendor Profitability:**

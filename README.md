@@ -3,20 +3,22 @@
 _Analyzing vendor efficiency and profitability to support strategic purchasing and inventory decisions using SQL and Python._
 
 ---
-
-## OVERVIEW
-
-This project evaluates vendor performance and retail inventory dynamics to drive strategic insights for purchasing, pricing and inventory optimization. A complete data pipeline was built using SQL for ETL, Python for analysis and hypothesis testing.
-
----
 ## BUSINESS PROBLEM
 
-Effective inventory and sales management are critical in the retail sector. This project aims to:
-- Identify underperforming brands needing pricing or promotional adjustments
-- Determine vendor contributions to sales and profits
-- Analyze the cost-benefit of bulk purchasing
-- Investigate inventory turnover ineffectiveness
-- Statistically validate differences in vendor profitability
+Effective inventory and sales management are critical for optimizing profitability 
+in the retail and wholesale industry. Companies need to ensure that they are not 
+incurring losses due to inefficient pricing, poor inventory turnover, or vendor 
+dependency. 
+
+## OBJECTIVE
+
+- Identify underperforming brands that require promotional or pricing 
+adjustments. 
+- Determine top vendors contributing to sales and gross profit. 
+- Analyze the impact of bulk purchasing on unit costs. 
+- Assess inventory turnover to reduce holding costs and improve efficiency. 
+- Investigate the profitability variance between high-performing and low
+performing vendors. 
 
 ---
 ## DATASET

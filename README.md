@@ -29,7 +29,7 @@ Dataset link: https://www.kaggle.com/datasets/harshmadhavan/vendor-performance-a
 ## PROJECT STRUCTURE
 
 ```
-Vendor-Performance-Analysis/
+Vendor-Perfroamnce-Analysis/
 │
 ├── data/
 │   └── dataset/
@@ -39,28 +39,46 @@ Vendor-Performance-Analysis/
 │   ├── 02_raw_load.sql
 │   └── 03_data_Cleaning_&_preparation.sql
 │
-└── notebooks/
-|    └── Figures/
-|       ├── 1_distribution_plot.png
-|       ├── 2_boxplots.png
-        ├── 3_top_10_vendors.png
-        ├── 4_heatmap.png
-        ├── 5_brands_for_promotional_pricing_adjustments.png
-        ├── 6_top_vendors_&_brands.png
-        ├── 7_top_10_vendors_contribution.png
-        ├── 8_bulk_purchasing_&_unit_price.png
-        └── 9_confidence_interval.png
+├── analysis.ipynb
+│
+├── Figures/
+│   ├── 1_distribution_plot.png
+│   ├── 2_boxplots.png
+│   ├── 3_top_10_vendors.png
+│   ├── 4_heatmap.png
+│   ├── 5_brands_for_promotional_pricing_adjustments.png
+│   ├── 6_top_vendors_&_brands.png
+│   ├── 7_top_10_vendors_contribution.png
+│   ├── 8_bulk_purchasing_&_unit_price.png
+│   └── 9_confidence_interval.png
+│
+├── Outputs/
+│   ├── 1_vendors.csv
+│   ├── 2_products.csv
+│   ├── 3_brands_for_adjustments.csv
+│   ├── 4_vendor_performance.csv
+│   ├── 5_top_vendors_contribution.csv
+│   ├── 6_unit_price_per_order_size.csv
+│   ├── 7_stock_turnover.csv
+│   └── 8_inventory_per_vendor.csv
+│
+├── dashboard/
+│   ├── dashboard.pbix
+│   └── screenshot.png
+│
+└── README.md
 ```
 
 ---
 ## DATA CLEANING & PREPARATION
 
+- Cleaned raw tables in SQL, handled inconsistent casings, whitespaces, duplicates, inconsistent data types, outliers.
+- Created summary tables with vendor-level metrics
 - Removed transactions with:
   - Gross Profit <= 0
   - Profit Margin <= 0
   - Sales Quantity = 0
-- Created summary tables with vendor-level metrics
-- Converted data types, handles outliers, merged lookup tables
+- Created cleaned vendor-level aggregated table in SQL Server and used it in Python to perform analysis.
 
 ---
 ## EXPLORATORY DATA ANALYSIS

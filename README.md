@@ -126,19 +126,30 @@ without compromising profitability.
 
 5. **Vendors with Low Inventory Turnover:**
 
+Total Unsold Inventory Capital: $2.71M
 
-   
-4. **Inventory Turnover:** $2.71M worth of unsold inventory
-5. **Vendor Profitability:**
-       - High Profit Vendors: Mean Margin = 31.17%
-       - Low Profit vendors: Mean Margin = 41.55%
-6. **Hypotheseis Testing:** Statistically significant difference in profit margins. **This highlights the need to diversify vendor strategies.**
+| Vendor Name | Stock Turnover |
+| --- | --- |
+| ALISA CARR BEVERAGES |	0.62 |
+| HIGHLAND WINE MERCHANTS LLC | 0.71 |
+| PARK STREET IMPORTS LLC |	0.75 |
+| Circa Wines	| 0.75 |
+| KLIN SPIRITS LLC |	0.76 |
+| Dunn Wine Brokers	| 0.76 |
+| CENTEUR IMPORTS LLC	| 0.77 |
+| SMOKY QUARTZ DISTILLERY LLC	| 0.78 |
+| TAMWORTH DISTILLING	| 0.8 |
+| THE IMPORTED GRAPE LLC	| 0.80 |
+| WALPOLE MTN VIEW WINERY	| 0.82 |
 
----
-## DASHBOARD
+![Stock Turnover](Outputs/7_stockturnover.csv)
 
-dashboard link: https://github.com/SanaaWeee2006/vendor-performance-analysis-sql-python/blob/main/vendor_performance_analysis_dashboard.pbix <br>
-image - https://github.com/SanaaWeee2006/vendor-performance-analysis-sql-python/blob/main/dashboard.png
+6. **Profit Margin Comparison: High vs. Low Performing vendors:**
+
+- Top vendors Profit Margin (95% CI): (30.74), (31.61), Mean: 31.18 
+- Low vendors Profit Margin (95% CI): (40.50), (42.64), Mean: 41.57
+
+![Profit Margin's](Figures/9_confidence_interval.png)
 
 ---
 ## RECOMMENDATIONS

@@ -81,24 +81,29 @@ Vendor-Perfroamnce-Analysis/
 - Created cleaned vendor-level aggregated table in SQL Server and used it in Python to perform analysis.
 
 ---
-## EXPLORATORY DATA ANALYSIS
-
-**Negative or Zero Values Detected:**
-- Gross Profit: Min -52,00.78 (loss making sales)
-- Profit Margin: Min -inf (sales at zero or below cost)
-- Unsold Inventory: Indicating slow-moving stock
-
-**Outliers Identified:**
-- High Freight Costs (upto 257K)
-- Large Purchase/Actual Prices
-
-**Correlation Analysis:**
-- Weak between Purchases Price & Profit
-- Strong between Purchase Qty & Sales Qty
-- Negative between Profit Margin & Sales Price
-
----
 ## KEY FINDINGS
+
+1. **Statistical Analysis:**
+   
+![boxplot](Figures/2_boxplots.png)
+
+  - Freight Cost: Huge variation from 0.09 to 257,032 suggests logistics inefficiencies or bulk shipments.
+  - Stock Turnover: Ranges from 0 to 274.5 indicating that some products sell extremely fast while others remain in stock indefinitely. Value more than 1 indicates that sold quantity for that product is higher than purchased quantity due to either sales are being fulfilled from older stock.
+
+2. **Reliance on top 10 vendors:**
+
+| Top 10 Vendors | Top 10 vendor's purchase contribution |
+| --- | --- |
+| ![Top vendors](Figures/3_top_10_vendors.png) | ![Top 10 vendors contribution](Figures/7_top_10_vendors_contribution.png)
+
+The top 10 vendors contribute approximately 65% of total purchases. This over
+reliance on a few vendors may introduce risks such as supply chain disruptions, 
+indicating a need for diversification. 
+
+[Vendors](Outputs/1_vendors.csv) [Vendors Purchase Contribution](Outputs/5_top_vendors_contribution.csv)
+
+3. **Brands Performance:**
+
 
 1. **Brands for Promotions:** 198 brands with low sales but high profit margins
 2. **Top Vendors:** Top 10 Vendors contribute approximately 65% of purchases. **This possess risk of over-reliance**
